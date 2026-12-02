@@ -18,7 +18,7 @@ subtitle: "Bonus Block: Deploying a Website"
 6. Configure `gitprofile.config.ts`
 
 
-## *End of Block* 🎉 {background-color="black" background-opacity="0.2" background-image="images/backgrounds/kaiser.jpg"}
+## *End of Block* 🎉 {background-color="black" background-opacity="0.2" background-image="images/backgrounds/dolomites.jpg"}
 
 :::{.r-fit-text}
 Any Questions?

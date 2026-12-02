@@ -241,11 +241,9 @@ git commit -h
 
 :::
 
-# Questions? {background-opacity="0.4" background-image="images/backgrounds/questions.gif" background-position="top"}
+# Questions?
 
 I'm aware this was a lot to take in.
-
-<!-- Src: https://giphy.com/gifs/dogs-puppy-confused-xT0xeuOy2Fcl9vDGiA -->
 
 ## Practical: git Command Library (1){background-color="black"}
 

@@ -3,10 +3,10 @@ title: "Intro to `git`"
 subtitle: "Block 2.2: History"
 ---
 
-# Traveling Through Time: `git log` {background-color="black" background-opacity="0.5" background-image="images/backgrounds/back-to-the-future-time.gif"}
+# Traveling Through Time: `git log` {background-color="black" background-opacity="0.5" background-image="images/backgrounds/shelby-bauman-WDJvg5NsdFU-unsplash-1214x914.jpg"}
 
 ::: attribution
-Background: https://giphy.com/gifs/back-to-the-future-dgEIhYAo3lZiE
+Photo by [Shelby Bauman](https://unsplash.com/@scatteredbitsoflight?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/photos/a-person-holding-a-clock-in-their-hand-WDJvg5NsdFU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
 :::
 
 ## Seeing History
@@ -40,10 +40,10 @@ You can move up and down with the arrow keys and leave the log view by pressing 
 4. Copy the commit hash of the 2nd commit you made in the repository
 5. Also explore the git history in a GUI
 
-# *Properly* Traveling Through Time: <br> `git checkout`  {background-color="black" background-opacity="0.5" background-image="images/backgrounds/back-to-the-future-travel.gif"}
+# *Properly* Traveling Through Time: <br> `git checkout`  {background-color="black" background-opacity="0.5" background-video="images/backgrounds/time-travel15327417_1920_1080_30fps.mp4" background-video-loop="true" background-video-muted="true"}
 
 ::: attribution
-Background: https://giphy.com/gifs/back-to-the-future-xsF1FSDbjguis
+Video by [Nicola Narracci](https://www.pexels.com/video/abstract-tunnel-with-colorful-lights-36142714/) via Pexels.
 :::
 
 ## `git checkout`
