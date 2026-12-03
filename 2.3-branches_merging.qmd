@@ -129,15 +129,11 @@ And how to avoid it.
 
 ## Merge Conflicts: Illustration (1)
 
-![Starting situation, each box corresponds to the file's contents in a commit](images/drawings/merge-conflict-start.svg)
+![The merge conflict arises because both branches change the same line](images/drawings/merge-conflict.png)
 
 ## Merge Conflicts: Illustration (2)
 
-![The merge conflict arises because both change the same line](images/drawings/merge-conflict-end.svg)
-
-## Merge Conflicts: Illustration (3)
-
-![We could've avoided the merge conflict, by merging main into feature before doing the change on feature](images/drawings/merge-conflict-avoid.svg)
+![We could've avoided the merge conflict, by merging main into feature before doing the change on feature](images/drawings/merge-conflict-prevented.png)
 
 ## Resolving Merge Conflicts
 

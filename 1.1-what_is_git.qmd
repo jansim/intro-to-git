@@ -16,7 +16,7 @@ Background: https://unsplash.com/photos/842ofHC6MaI
 
 ::: {.fragment}
 
-![Git only looks at and tracks the *changes* in a file](images/carpentries/play-changes.svg)
+![Git only looks at and tracks the *changes* in a file](images/drawings/tracking-changes.png)
 
 :::
 

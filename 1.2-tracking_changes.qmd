@@ -5,7 +5,7 @@ subtitle: "Block 1.2: Tracking Changes in git"
 
 ## The 3 Levels of Changes in git
 
-![Changes can be either unstaged, staged or commited.](images/carpentries/git-staging-area.svg)
+![Changes can be either unstaged, staged or commited.](images/drawings/git-areas.png)
 
 - When we first make a change it is *unstaged*
 - Once we `add` the change to the staging area it is *staged*
@@ -13,7 +13,7 @@ subtitle: "Block 1.2: Tracking Changes in git"
 
 ## Tracking Changes: `git add` and `git commit`
 
-![](images/carpentries/git-staging-area.svg)
+![](images/drawings/git-areas.png)
 
 Files are added to the staging area with <br> `git add <path to file or directory>`
 
