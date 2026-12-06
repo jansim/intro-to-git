@@ -157,6 +157,8 @@ git config --global user.name "Your Name"
 git config --global user.email "your.email@yourmail.edu"
 ```
 
+Ommitting the last part of the commands (in-between the quotes) will output the current configuration.
+
 ## *End of Section* 🎉 {background-color="black"}
 
 :::{.r-fit-text}
