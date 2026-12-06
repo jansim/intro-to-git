@@ -65,19 +65,13 @@ Git can be used via both a CLI and GUI.
 
 ::::
 
-## CLI vs. GUI?!
+## CLI vs. GUI?! (CLI)
 
-:::: {.columns}
-
-::: {.column width="50%"}
 ![An example of using git in a command line interface (CLI)](images/screenshots/terminal-empty.png)
-:::
 
-::: {.column width="50%"}
+## CLI vs. GUI?! (GUI)
+
 ![An example of using git in SourceGit, a graphical user interface (GUI)](images/screenshots/sourcegit.png)
-:::
-
-::::
 
 ## CLI vs. GUI: `git`
 
