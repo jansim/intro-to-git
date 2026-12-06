@@ -218,29 +218,6 @@ You can *undo* any changes to files with <br>
 
 - This is one of the super-powers of using git, allowing you to just go ahead and change your files without wasting time having to create backups
 
-## Interim: The anatomy of a git command 🔍️
-
-Git commands, like many other CLI tools follow a certain structure:
-
-```bash
-git status
-
-git commit -m "Adding example.txt"
-
-git config --global user.name "Your Name"
-```
-
-:::{.fragment}
-
-With `-h` you can get help on any git command 🚨
-
-```bash
-git status -h
-git commit -h
-```
-
-:::
-
 # Questions?
 
 I'm aware this was a lot to take in.
