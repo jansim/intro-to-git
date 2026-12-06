@@ -124,7 +124,7 @@ git checkout 795780d
 
 ## Referencing Commits Relatively
 
-- You will also see `HEAD` in e.g. the `git log` or Sourcetree view
+- You will also see `HEAD` in e.g. the `git log` or SourceGit view
 - `HEAD` can be used to reference commits *relatively*
   - `HEAD` the current commit
   - `HEAD~1` the previous commit
@@ -132,7 +132,7 @@ git checkout 795780d
 
 ## Tracking changes: Using a GUI
 
-![The labels in Sourcetree mirror the names within the git CLI](images/screenshots/sourcetree-test.png)
+![The labels in SourceGit mirror the names within the git CLI](images/screenshots/sourcegit.png)
 
 # Questions?
 

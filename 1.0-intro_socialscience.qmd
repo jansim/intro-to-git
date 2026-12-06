@@ -68,7 +68,7 @@ The speed of the class is always a bit variable, so the number of covered topics
 
 - Software
   - *git*: The tool itself
-  - *Sourcetree*: A graphical user interface (GUI) to use git
+  - *SourceGit*: A graphical user interface (GUI) to use git
   - *Visual Studio Code*: A text editor, which also allows using git via its GUI
 
 - *GitHub*: Website to collaborate via git

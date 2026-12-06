@@ -140,9 +140,9 @@ And how to avoid it.
 - To resolve a merge conflict, we will have to pick one of the two versions
   - Once a solution is picked for every conflict you can commit the solution and the merge continues / finishes
 - Picking a solution is easiest to do by using GUI tools
-  - Both Sourcetree and VSCode have great UIs for this
+  - Both SourceGit and VSCode have great UIs for this
 
-# DEMO: Resolving merge conflicts in VS Code and SourceTree
+# DEMO: Resolving merge conflicts in VS Code and SourceGit
 
 # *Practical:* Creating & Resolving a Merge Conflict {background-color="black"}
 

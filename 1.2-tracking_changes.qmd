@@ -253,9 +253,9 @@ I'm aware this was a lot to take in.
 4. Commit the changes (with a good commit message)
 5. Delete the `library.txt` and restore it
 
-## Let's get Graphical: Tracking Changes in SourceTree
+## Let's get Graphical: Tracking Changes in SourceGit
 
-![The labels in Sourcetree mirror the names within the git CLI](images/screenshots/sourcetree-test.png)
+![The labels in SourceGit mirror the names within the git CLI](images/screenshots/sourcegit.png)
 
 - Demo!
 

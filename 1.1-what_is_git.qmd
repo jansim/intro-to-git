@@ -74,7 +74,7 @@ Git can be used via both a CLI and GUI.
 :::
 
 ::: {.column width="50%"}
-![An example of using git in SourceTree, a graphical user interface (GUI)](images/screenshots/sourcetree-test.png)
+![An example of using git in SourceGit, a graphical user interface (GUI)](images/screenshots/sourcegit.png)
 :::
 
 ::::
@@ -83,7 +83,7 @@ Git can be used via both a CLI and GUI.
 
 - `git` itself is a CLI program
 - But, many GUIs are available
-  - [Sourcetree](https://www.sourcetreeapp.com/)
+  - [SourceGit](https://github.com/sourcegit-org/sourcegit)
   - [Visual Studio Code](https://code.visualstudio.com/)*
   - [Rstudio](https://posit.co/download/rstudio-desktop/)*
   - [Github Desktop](https://github.com/apps/desktop)

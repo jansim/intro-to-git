@@ -12,7 +12,7 @@ format:
   - TODO: create new info for that, installing git, vscode, ..?
   - Installing git
   - Installing vscode
-  - Installing sourcetree
+  - Installing SourceGit
   - Creating a github account
 
 ## Block 1
